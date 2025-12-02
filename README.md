@@ -9,6 +9,7 @@ An external lanecover application for rhythm games.
 - Entirely black window with no borders
 - Window stays on top of other applications, like rhythm games
 - Resizable
+- Click and drag to move
 - Double click to close
 - Right click to minimize.
 
